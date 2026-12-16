@@ -13,7 +13,7 @@ prior written permission from the copyright holder.
 官方 itch.io 页面游玩。未经版权方书面许可，不得复制、再分发、
 转载托管、修改、反编译或制作衍生作品。
 
-Build: BYQ90F-20261216-48D7
+Build: BYQ91F-20261216-2D03
 Third-party libraries included in this build:
 - qrcode-generator (MIT License)
 - jsQR (Apache License 2.0)
